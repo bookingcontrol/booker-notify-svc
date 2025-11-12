@@ -1,7 +1,7 @@
 github.com/IBM/sarama v1.43.0 h1:YFFDn8mMI2QL0wOrG0J2sFoVIAFl7hS9JQi2YZsXtJc=
 github.com/IBM/sarama v1.43.0/go.mod h1:zlE6HEbC/SMQ9mhEYaF7nNLYOUyrs0obySKCckWP9BM=
-github.com/bookingcontrol/booker-contracts-go v1.0.5 h1:E8b2qO9nWbbKpvdUQc2CLkKI31xHqmy3Vn5pf5aNkdg=
-github.com/bookingcontrol/booker-contracts-go v1.0.5/go.mod h1:Kgm7yiCAfbY6XKPS03+senA5FEzZW7b5HyMU/rxgYM0=
+github.com/bookingcontrol/booker-contracts-go v1.0.7 h1:mgftYzrvVMf7LtDDvEFttsBtoBTUdzhAKITFgOAKNXY=
+github.com/bookingcontrol/booker-contracts-go v1.0.7/go.mod h1:Kgm7yiCAfbY6XKPS03+senA5FEzZW7b5HyMU/rxgYM0=
 github.com/coreos/go-systemd/v22 v22.5.0/go.mod h1:Y58oyj3AT4RCenI/lSvhwexgC+NSVTIJ3seZv2GcEnc=
 github.com/creack/pty v1.1.9/go.mod h1:oKZEueFk5CKHvIhNR5MUki03XCEU+Q6VDXinZuGJ33E=
 github.com/davecgh/go-spew v1.1.0/go.mod h1:J7Y8YcW2NihsgmVo/mv3lAwl/skON4iLHjSsI+c5H38=
